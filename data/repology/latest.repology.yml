@@ -1,99 +1,3 @@
-- repo: distri
-  srcname: tmux
-  binname: tmux
-  visiblename: tmux
-  version: "3.1"
-  origversion: 3.1-6
-  status: outdated
-  vulnerable: true
-- repo: apertis_v2024
-  subrepo: v2024/sdk
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-3+apertis1
-  status: outdated
-  maintainers:
-    - rfrancoise@debian.org
-- repo: arch
-  subrepo: extra
-  srcname: tmux
-  binname: tmux
-  visiblename: tmux
-  version: "3.8"
-  origversion: 3.8-1
-  status: newest
-  summary: Terminal multiplexer
-  licenses:
-    - BSD
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: 3.6b
-  origversion: null
-  status: legacy
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: "3.7"
-  origversion: null
-  status: legacy
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: 3.7a
-  origversion: null
-  status: legacy
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: 3.7b
-  origversion: null
-  status: legacy
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: 3.7c
-  origversion: null
-  status: legacy
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: tmux
-  binname: terminal/tmux
-  visiblename: tmux
-  version: "3.8"
-  origversion: null
-  status: newest
-  summary: tmux terminal multiplexer
-  categories:
-    - Applications/System Utilities
 - repo: openkylin_1_0
   subrepo: yangtze/main
   srcname: tmux
@@ -107,239 +11,41 @@
     - packaging@lists.openkylin.top
   categories:
     - admin
-- repo: openkylin_1_0
-  subrepo: yangtze-proposed/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: "3.4"
-  origversion: 3.4-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-- repo: aixtoolbox
-  srcname: tmux
-  visiblename: tmux
-  version: 3.6a
-  origversion: 3.6a-1
-  status: outdated
-  summary: A terminal multiplexer
-  licenses:
-    - ISC
-  categories:
-    - Development/Languages
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: tmux
-  visiblename: tmux
-  version: "2.7"
-  origversion: 2.7-3.el8
-  status: outdated
-  summary: A terminal multiplexer
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ISC and BSD
-  categories:
-    - Applications/System
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: "3.4"
-  origversion: 3.4-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-- repo: openkylin_3_0
-  subrepo: huanghe/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: "3.4"
-  origversion: 3.4-ok1
-  status: legacy
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-- repo: almalinux_9
-  subrepo: BaseOS
-  srcname: tmux
-  binnames:
-    - tmux-debugsource
-    - tmux-debuginfo
-    - tmux
-  visiblename: tmux
-  version: 3.2a
-  origversion: 3.2a-6.el9
-  status: outdated
-  summary: A terminal multiplexer
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ISC and BSD
-  categories:
-    - Unspecified
-- repo: openkylin_3_0
-  subrepo: huanghe-proposed/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.6a
-  origversion: 3.6a-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-- repo: apertis_v2025
-  subrepo: v2025/sdk
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-3+apertis1
-  status: outdated
-  maintainers:
-    - rfrancoise@debian.org
-- repo: apertis_v2026
-  subrepo: v2026/development
+- repo: parrot
+  subrepo: parrot/main
   srcname: tmux
   binnames:
     - tmux
   visiblename: tmux
   version: 3.5a
-  origversion: 3.5a-3+apertis1
+  origversion: 3.5a-3
   status: outdated
   maintainers:
     - seb@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
+  categories:
+    - admin
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: tmux
   binnames:
     - tmux
   visiblename: tmux
   version: 3.5a
-  origversion: 3.5a-3+apertis1
+  origversion: 3.5a-3
   status: outdated
   maintainers:
     - seb@debian.org
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tmux
-  binname: tmux
-  visiblename: tmux
-  version: "3.8"
-  origversion: 3.8-1
-  status: newest
-  summary: Terminal multiplexer
-  licenses:
-    - BSD
-- repo: aix_osp
-  srcname: tmux
-  visiblename: tmux
-  version: "2.5"
-  origversion: 2.5-1
-  status: legacy
-- repo: aix_osp
-  srcname: tmux
-  visiblename: tmux
-  version: "2.6"
-  origversion: 2.6-1
-  status: legacy
-- repo: nix_stable_24_11
-  srcname: tmux
-  visiblename: tmux
-  version: 3.5a
-  origversion: null
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - jawr@gmx.de
-    - fpletz@fnordicwalking.de
-  licenses:
-    - BSD-3-Clause
-- repo: amazon_2
-  srcname: tmux
-  visiblename: tmux
-  version: "1.8"
-  origversion: 1.8-4.amzn2
-  status: outdated
-  summary: A terminal multiplexer
-  licenses:
-    - ISC and BSD
   categories:
-    - Applications/System
-- repo: aosc
-  srcname: app-utils/tmux
-  binname: tmux
-  visiblename: tmux
-  version: "3.8"
-  origversion: null
-  status: newest
-  summary: Terminal multiplexer
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aix_osp
+    - admin
+- repo: pclinuxos
   srcname: tmux
   visiblename: tmux
-  version: "2.7"
-  origversion: 2.7-1
-  status: legacy
-- repo: aix_osp
-  srcname: tmux
-  visiblename: tmux
-  version: "2.8"
-  origversion: 2.8-1
-  status: legacy
-- repo: aixtoolbox
-  srcname: tmux
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-1
-  status: legacy
-  summary: A terminal multiplexer
-  licenses:
-    - ISC
-  categories:
-    - Development/Languages
-- repo: apertis_v2023
-  subrepo: v2023/sdk
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-3+apertis1~v2023
+  version: "3.4"
+  origversion: 3.4-1pclos2024
   status: outdated
-  maintainers:
-    - rfrancoise@debian.org
+  summary: Terminal multiplexer program
+  categories:
+    - Terminals
 - repo: adelie_current
   subrepo: user
   srcname: tmux
@@ -430,32 +136,98 @@
   version: "2.3"
   origversion: 2.3-1
   status: legacy
-- repo: alpine_3_17
-  subrepo: main
+- repo: aix_osp
   srcname: tmux
-  binname: tmux
+  visiblename: tmux
+  version: "2.5"
+  origversion: 2.5-1
+  status: legacy
+- repo: aix_osp
+  srcname: tmux
+  visiblename: tmux
+  version: "2.6"
+  origversion: 2.6-1
+  status: legacy
+- repo: aix_osp
+  srcname: tmux
+  visiblename: tmux
+  version: "2.7"
+  origversion: 2.7-1
+  status: legacy
+- repo: aix_osp
+  srcname: tmux
+  visiblename: tmux
+  version: "2.8"
+  origversion: 2.8-1
+  status: legacy
+- repo: aixtoolbox
+  srcname: tmux
   visiblename: tmux
   version: 3.3a
-  origversion: 3.3a-r0
-  status: outdated
-  summary: Tool to control multiple terminals from a single terminal
-  maintainers:
-    - ncopa@alpinelinux.org
+  origversion: 3.3a-1
+  status: legacy
+  summary: A terminal multiplexer
   licenses:
     - ISC
-- repo: alpine_3_17
-  subrepo: main
+  categories:
+    - Development/Languages
+- repo: aixtoolbox
   srcname: tmux
-  binname: tmux-doc
-  visiblename: tmux-doc
-  version: 3.3a
-  origversion: 3.3a-r0
+  visiblename: tmux
+  version: 3.6a
+  origversion: 3.6a-1
   status: outdated
-  summary: Tool to control multiple terminals from a single terminal (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
+  summary: A terminal multiplexer
   licenses:
     - ISC
+  categories:
+    - Development/Languages
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: tmux
+  visiblename: tmux
+  version: "2.7"
+  origversion: 2.7-3.el8
+  status: outdated
+  summary: A terminal multiplexer
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ISC and BSD
+  categories:
+    - Applications/System
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: tmux
+  visiblename: tmux
+  version: "2.7"
+  origversion: 2.7-4.el8_10
+  status: outdated
+  summary: A terminal multiplexer
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ISC and BSD
+  categories:
+    - Applications/System
+- repo: almalinux_9
+  subrepo: BaseOS
+  srcname: tmux
+  binnames:
+    - tmux-debugsource
+    - tmux-debuginfo
+    - tmux
+  visiblename: tmux
+  version: 3.2a
+  origversion: 3.2a-6.el9
+  status: outdated
+  summary: A terminal multiplexer
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ISC and BSD
+  categories:
+    - Unspecified
 - repo: alpine_3_18
   subrepo: main
   srcname: tmux
@@ -482,6 +254,13 @@
     - ncopa@alpinelinux.org
   licenses:
     - ISC
+- repo: aix_osp
+  srcname: tmux
+  visiblename: tmux
+  version: "1.4"
+  origversion: 1.4-1
+  status: legacy
+  vulnerable: true
 - repo: alpine_3_19
   subrepo: main
   srcname: tmux
@@ -493,6 +272,19 @@
   summary: Tool to control multiple terminals from a single terminal
   maintainers:
     - ncopa@alpinelinux.org
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: main
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: 3.8-r0
+  status: newest
+  summary: Tool to control multiple terminals from a single terminal
+  maintainers:
+    - miyopan@e.email
   licenses:
     - ISC
 - repo: alpine_3_19
@@ -573,17 +365,6 @@
     - cielesti@protonmail.com
   licenses:
     - ISC
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: tmux
-  binname: tmux
-  visiblename: tmux
-  version: "3.8"
-  origversion: 3.8-1
-  status: newest
-  summary: A terminal multiplexer
-  licenses:
-    - spdx:ISC
 - repo: alpine_3_22
   subrepo: main
   srcname: tmux
@@ -644,6 +425,19 @@
   version: 3.7c
   origversion: 3.7c-r0
   status: outdated
+  summary: Tool to control multiple terminals from a single terminal (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: main
+  srcname: tmux
+  binname: tmux-doc
+  visiblename: tmux-doc
+  version: "3.8"
+  origversion: 3.8-r0
+  status: newest
   summary: Tool to control multiple terminals from a single terminal (documentation)
   maintainers:
     - miyopan@e.email
@@ -730,6 +524,95 @@
     - ISC and BSD
   categories:
     - Applications/System
+- repo: amazon_2
+  srcname: tmux
+  visiblename: tmux
+  version: "1.8"
+  origversion: 1.8-4.amzn2
+  status: outdated
+  summary: A terminal multiplexer
+  licenses:
+    - ISC and BSD
+  categories:
+    - Applications/System
+- repo: aosc
+  srcname: app-utils/tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: null
+  status: newest
+  summary: Terminal multiplexer
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: apertis_v2023
+  subrepo: v2023/sdk
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: 3.3a-3+apertis1~v2023
+  status: outdated
+  maintainers:
+    - rfrancoise@debian.org
+- repo: apertis_v2024
+  subrepo: v2024/sdk
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: 3.3a-3+apertis1
+  status: outdated
+  maintainers:
+    - rfrancoise@debian.org
+- repo: apertis_v2025
+  subrepo: v2025/sdk
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: 3.3a-3+apertis1
+  status: outdated
+  maintainers:
+    - rfrancoise@debian.org
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.5a
+  origversion: 3.5a-3+apertis1
+  status: outdated
+  maintainers:
+    - seb@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.5a
+  origversion: 3.5a-3+apertis1
+  status: outdated
+  maintainers:
+    - seb@debian.org
+- repo: arch
+  subrepo: extra
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: 3.8-1
+  status: newest
+  summary: Terminal multiplexer
+  licenses:
+    - BSD
 - repo: aur
   srcname: tmux-git
   binname: tmux-git
@@ -971,6 +854,17 @@
     - ISC AND BSD-2-Clause AND BSD-3-Clause AND SSH-short AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: 3.7c
+  origversion: null
+  status: legacy
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
 - repo: chimera
   subrepo: main
   srcname: tmux
@@ -1299,38 +1193,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-terminal
-- repo: fedora_39
-  subrepo: release
-  srcname: tmux
-  binnames:
-    - tmux
-    - tmux-debuginfo
-    - tmux-debugsource
-  visiblename: tmux
-  version: 3.3a
-  origversion: 3.3a-5.20230918gitb202a2f.fc39
-  status: legacy
-  summary: A terminal multiplexer
-  licenses:
-    - ISC and BSD
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: tmux
-  binnames:
-    - tmux
-    - tmux-debuginfo
-    - tmux-debugsource
-  visiblename: tmux
-  version: 3.5a
-  origversion: 3.5a-2.fc39
-  status: outdated
-  summary: A terminal multiplexer
-  licenses:
-    - ISC AND BSD-2-Clause AND BSD-3-Clause AND SSH-short AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: tmux
@@ -1391,6 +1253,14 @@
     - ISC AND BSD-2-Clause AND BSD-3-Clause AND SSH-short AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
+- repo: distri
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.1"
+  origversion: 3.1-6
+  status: outdated
+  vulnerable: true
 - repo: fedora_42
   subrepo: release
   srcname: tmux
@@ -1522,7 +1392,7 @@
   binname: tmux23
   visiblename: sysutils/tmux23
   version: "2.3"
-  origversion: "2.3_2"
+  origversion: "2.3_3"
   status: legacy
   summary: Terminal Multiplexer (old stable version 2.3)
   maintainers:
@@ -1534,7 +1404,7 @@
   binname: tmux
   visiblename: sysutils/tmux
   version: "3.8"
-  origversion: null
+  origversion: "3.8_1"
   status: newest
   summary: Terminal Multiplexer
   maintainers:
@@ -1657,9 +1527,9 @@
   binnames:
     - tmux
   visiblename: tmux
-  version: 3.7c
-  origversion: 3.7c-1
-  status: outdated
+  version: "3.8"
+  origversion: 3.8-1
+  status: newest
   maintainers:
     - seb@debian.org
   categories:
@@ -1673,18 +1543,6 @@
   status: newest
   maintainers:
     - owen@owenrafferty.com
-- repo: nix_stable_24_05
-  srcname: tmux
-  visiblename: tmux
-  version: "3.4"
-  origversion: null
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - jawr@gmx.de
-    - fpletz@fnordicwalking.de
-  licenses:
-    - BSD-3-Clause
 - repo: liguros_stable
   srcname: app-misc/tmux
   visiblename: app-misc/tmux
@@ -1698,6 +1556,16 @@
     - ISC
   categories:
     - app-misc
+- repo: spack
+  srcname: tmux
+  visiblename: tmux
+  version: 3.6a
+  origversion: null
+  status: outdated
+  maintainers:
+    - fallback-mnt-spack@repology
+  licenses:
+    - ISC
 - repo: liguros_stable
   srcname: app-misc/tmux
   visiblename: app-misc/tmux
@@ -1868,6 +1736,52 @@
   summary: Terminal multiplexer
   licenses:
     - BSD
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: 3.8-1
+  status: newest
+  summary: Terminal multiplexer
+  licenses:
+    - BSD
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: 3.8-1
+  status: newest
+  summary: A terminal multiplexer
+  licenses:
+    - spdx:ISC
+- repo: nix_stable_24_05
+  srcname: tmux
+  visiblename: tmux
+  version: "3.4"
+  origversion: null
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - jawr@gmx.de
+    - fpletz@fnordicwalking.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_24_11
+  srcname: tmux
+  visiblename: tmux
+  version: 3.5a
+  origversion: null
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - jawr@gmx.de
+    - fpletz@fnordicwalking.de
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_25_05
   srcname: tmux
   visiblename: tmux
@@ -1903,6 +1817,29 @@
     - fpletz@fnordicwalking.de
   licenses:
     - BSD-3-Clause
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: null
+  status: newest
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
+- repo: nix_stable_26_11
+  srcname: tmux
+  visiblename: tmux
+  version: "3.8"
+  origversion: null
+  status: newest
+  summary: Terminal multiplexer
+  maintainers:
+    - ethan@ethancedwards.com
+    - fpletz@fnordicwalking.de
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: tmux
   visiblename: tmux
@@ -1915,22 +1852,6 @@
     - fpletz@fnordicwalking.de
   licenses:
     - BSD-3-Clause
-- repo: openeuler_22_03_lts_sp1
-  srcname: tmux
-  binnames:
-    - tmux
-    - tmux-help
-    - tmux-debuginfo
-    - tmux-debugsource
-  visiblename: tmux
-  version: 3.2a
-  origversion: 3.2a-2.oe2203sp1
-  status: outdated
-  summary: A terminal multiplexer
-  licenses:
-    - ISC and BSD
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: tmux
   binnames:
@@ -2038,6 +1959,115 @@
   summary: tmux terminal multiplexer
   categories:
     - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: 3.6b
+  origversion: null
+  status: legacy
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: "3.7"
+  origversion: null
+  status: legacy
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: 3.7a
+  origversion: null
+  status: legacy
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: tmux
+  binname: terminal/tmux
+  visiblename: tmux
+  version: 3.7b
+  origversion: null
+  status: legacy
+  summary: tmux terminal multiplexer
+  categories:
+    - Applications/System Utilities
+- repo: openkylin_1_0
+  subrepo: yangtze-proposed/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: 3.3a-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: "3.4"
+  origversion: 3.4-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: "3.4"
+  origversion: 3.4-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
+- repo: openkylin_3_0
+  subrepo: huanghe/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: "3.4"
+  origversion: 3.4-ok1
+  status: legacy
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
+- repo: openkylin_3_0
+  subrepo: huanghe-proposed/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.6a
+  origversion: 3.6a-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
 - repo: openmamba
   subrepo: base
   srcname: tmux
@@ -2182,23 +2212,12 @@
   srcname: tmux
   binname: tmux
   visiblename: tmux
-  version: 3.7c
-  origversion: 3.7c-2
-  status: outdated
-  summary: A terminal multiplexer
-  maintainers:
-    - abrakadabra18262@protonmail.com
-- repo: parabola
-  subrepo: extra
-  srcname: tmux
-  binname: tmux
-  visiblename: tmux
   version: "3.8"
   origversion: 3.8-1
   status: newest
-  summary: Terminal multiplexer
-  licenses:
-    - BSD
+  summary: A terminal multiplexer
+  maintainers:
+    - abrakadabra18262@protonmail.com
 - repo: pardus_21
   subrepo: main
   srcname: tmux
@@ -2212,41 +2231,17 @@
     - rfrancoise@debian.org
   categories:
     - admin
-- repo: parrot
-  subrepo: parrot/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.5a
-  origversion: 3.5a-3
-  status: outdated
+- repo: stalix
+  srcname: bin/tmux/patched
+  binname: bin/tmux/patched
+  visiblename: bin/tmux/patched
+  version: "3.8"
+  origversion: null
+  status: newest
   maintainers:
-    - seb@debian.org
+    - anton@samokhvalov.xyz
   categories:
-    - admin
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: 3.5a
-  origversion: 3.5a-3
-  status: outdated
-  maintainers:
-    - seb@debian.org
-  categories:
-    - admin
-- repo: pclinuxos
-  srcname: tmux
-  visiblename: tmux
-  version: "3.4"
-  origversion: 3.4-1pclos2024
-  status: outdated
-  summary: Terminal multiplexer program
-  categories:
-    - Terminals
+    - bin
 - repo: pisi_main
   subrepo: main
   srcname: util/misc/tmux
@@ -2312,19 +2307,6 @@
   status: outdated
   licenses:
     - ISC
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: "2.8"
-  origversion: 2.8-3
-  status: outdated
-  maintainers:
-    - rfrancoise@debian.org
-  categories:
-    - admin
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: tmux
@@ -2540,6 +2522,34 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+- repo: slitaz_i486
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: null
+  status: outdated
+  summary: Terminal multiplexer.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
+- repo: slitaz_x86_64
+  srcname: tmux
+  binname: tmux
+  visiblename: tmux
+  version: 3.3a
+  origversion: null
+  status: outdated
+  summary: Terminal multiplexer.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
 - repo: solus
   srcname: tmux
   binname: tmux
@@ -2578,27 +2588,6 @@
     - fallback-mnt-spack@repology
   licenses:
     - ISC
-- repo: spack
-  srcname: tmux
-  visiblename: tmux
-  version: 3.6a
-  origversion: null
-  status: outdated
-  maintainers:
-    - fallback-mnt-spack@repology
-  licenses:
-    - ISC
-- repo: stalix
-  srcname: bin/tmux/patched
-  binname: bin/tmux/patched
-  visiblename: bin/tmux/patched
-  version: "3.8"
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: stalix_dev
   srcname: bin/tmux/patched
   binname: bin/tmux/patched
@@ -2671,19 +2660,6 @@
   categories:
     - admin
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: tmux
-  binnames:
-    - tmux
-  visiblename: tmux
-  version: "2.6"
-  origversion: 2.6-3ubuntu0.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - admin
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: tmux
   binnames:
@@ -2696,14 +2672,14 @@
     - rfrancoise@debian.org
   categories:
     - admin
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/main
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
   srcname: tmux
   binnames:
     - tmux
   visiblename: tmux
-  version: 3.2a
-  origversion: 3.2a-4ubuntu0.3
+  version: "2.6"
+  origversion: 2.6-3ubuntu0.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2717,6 +2693,19 @@
   visiblename: tmux
   version: 3.2a
   origversion: 3.2a-4build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - admin
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
+  srcname: tmux
+  binnames:
+    - tmux
+  visiblename: tmux
+  version: 3.2a
+  origversion: 3.2a-4ubuntu0.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2871,18 +2860,6 @@
   summary: terminal multiplexer
   licenses:
     - ISC license
-- repo: openeuler_20_03_lts_sp3
-  srcname: tmux
-  visiblename: tmux
-  version: 2.9a
-  origversion: 2.9a-2.oe1
-  status: outdated
-  summary: A terminal multiplexer
-  licenses:
-    - ISC and BSD
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: openeuler_20_03_lts_sp4
   srcname: tmux
   visiblename: tmux
@@ -2902,12 +2879,17 @@
   origversion: 2.9-1
   status: outdated
   vulnerable: true
-- repo: aix_osp
+- repo: openeuler_20_03_lts_sp3
   srcname: tmux
   visiblename: tmux
-  version: "1.4"
-  origversion: 1.4-1
-  status: legacy
+  version: 2.9a
+  origversion: 2.9a-2.oe1
+  status: outdated
+  summary: A terminal multiplexer
+  licenses:
+    - ISC and BSD
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: rosa_2019_1
   subrepo: contrib/release
