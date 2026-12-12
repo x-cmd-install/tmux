@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 898084,
       "digest": "sha256:fabf29af2d69e2760f3d07aed912f281907290a25ec4459e31e4b8cff154d0c9",
-      "download_count": 4062,
+      "download_count": 5311,
       "created_at": "2026-12-09T14:19:24Z",
       "updated_at": "2026-12-09T14:19:25Z",
       "browser_download_url": "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz"
