@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.8a` (2026-12-09)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 50,966 · **Forks**: 3,101 · **Open issues**: 4,341 · **Contributors**: 29
+- **Stars**: 50,983 · **Forks**: 3,103 · **Open issues**: 4,342 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 23 · **Closed issues**: 4329 · **Open issues**: 12 · **Commits**: 13142
+- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 25 · **Closed issues**: 4330 · **Open issues**: 12 · **Commits**: 13143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 10 | 13 | 30 | 6 | 443 |
-| last60d | 2026-10-20 | 1 | 13 | 15 | 73 | 7 | 593 |
-| 90d | 2026-09-20 | 1 | 23 | 20 | 133 | 8 | 963 |
-| last180d | 2026-06-22 | 6 | 31 | 22 | 295 | 10 | 1556 |
-| 360d | 2025-12-24 | 7 | 59 | 23 | 507 | 12 | 1823 |
-| last720d | 2024-12-29 | 9 | 59 | 23 | 797 | 12 | 2709 |
+| 30d | 2026-11-20 | 1 | 10 | 15 | 30 | 6 | 288 |
+| last60d | 2026-10-21 | 1 | 13 | 17 | 72 | 7 | 533 |
+| 90d | 2026-09-21 | 1 | 23 | 22 | 131 | 8 | 903 |
+| last180d | 2026-06-23 | 6 | 31 | 24 | 290 | 10 | 1499 |
+| 360d | 2025-12-25 | 7 | 59 | 25 | 508 | 12 | 1823 |
+| last720d | 2024-12-30 | 9 | 59 | 25 | 795 | 12 | 2710 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:22:18Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:51:38Z._
