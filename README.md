@@ -14,14 +14,14 @@ x install tmux
 
 ## Code insight
 
-Total: **149,508** lines of code across **696** files in the top 5 languages.
+Total: **149,944** lines of code across **699** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 97,528 | 10,230 | 14,179 | 210 |
-| Sh | 41,284 | 5,851 | 7,006 | 446 |
-| CHeader | 5,608 | 731 | 750 | 10 |
-| Bitbake | 1,968 | 2,122 | 601 | 29 |
+| C | 97,676 | 10,253 | 14,194 | 210 |
+| Sh | 41,540 | 5,877 | 7,052 | 449 |
+| CHeader | 5,615 | 731 | 750 | 10 |
+| Bitbake | 1,993 | 2,123 | 602 | 29 |
 | Happy | 1,674 | 0 | 218 | 1 |
 
 ## OpenSSF Scorecard
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 51,015 · **Forks**: 3,118 · **Open issues**: 4,343 · **Contributors**: 29
+- **Stars**: 51,049 · **Forks**: 3,127 · **Open issues**: 4,344 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 21 · **Closed issues**: 4334 · **Open issues**: 9 · **Commits**: 13178
+- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 17 · **Closed issues**: 4336 · **Open issues**: 8 · **Commits**: 13187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 10 | 11 | 34 | 3 | 323 |
-| last60d | 2026-10-23 | 1 | 12 | 13 | 74 | 4 | 568 |
-| 90d | 2026-09-23 | 1 | 21 | 18 | 134 | 5 | 938 |
-| last180d | 2026-06-25 | 6 | 30 | 20 | 292 | 7 | 1534 |
-| 360d | 2025-12-27 | 7 | 59 | 21 | 510 | 9 | 1858 |
-| last720d | 2025-01-01 | 9 | 59 | 21 | 798 | 9 | 2745 |
+| 30d | 2026-11-23 | 1 | 10 | 7 | 32 | 2 | 332 |
+| last60d | 2026-10-24 | 1 | 12 | 9 | 75 | 3 | 577 |
+| 90d | 2026-09-24 | 1 | 21 | 14 | 136 | 4 | 947 |
+| last180d | 2026-06-26 | 6 | 30 | 16 | 291 | 6 | 1543 |
+| 360d | 2025-12-28 | 7 | 59 | 17 | 511 | 8 | 1867 |
+| last720d | 2025-01-02 | 9 | 59 | 17 | 799 | 8 | 2752 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:24:01Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:11:11Z._
