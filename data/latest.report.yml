@@ -2,29 +2,29 @@ about:
   description: "tmux source code"
   license: ISC
   homepage: 
-  head: f1cad95
+  head: 0731f0d
   archived: false
   latestVersion: "3.8a"
   latestRelease: "3.8a"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T07:10:15Z
+  collectedAt: 2026-12-25T07:00:21Z
 timeline:
   created: 2015-06-03
-  lastCommit: 2026-12-23
+  lastCommit: 2026-12-24
   lastVersion: 2026-12-09
   lastRelease: 2026-12-09
   lastPrerelease: 
 popularity:
-  star: 50957
+  star: 50978
   watcher: 523
-  fork: 3129
+  fork: 3128
   release: 46
   contributor: 29
-  pullRequest: 1486
-  issue: 4344
+  pullRequest: 1487
+  issue: 4345
 language:
-  C: 3350389
-  Shell: 1794294
+  C: 3350346
+  Shell: 1794812
   Roff: 240127
   Yacc: 39679
   Python: 32777
@@ -35,76 +35,76 @@ language:
   Pawn: 3076
   Perl: 1660
   NASL: 285
-totalBytes: 5520513
+totalBytes: 5520988
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 1
     mergedPR: 10
-    openPR: 8
-    closedIssue: 31
-    openIssue: 2
-    commit: 333
+    openPR: 6
+    closedIssue: 29
+    openIssue: 3
+    commit: 337
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 1
     mergedPR: 12
-    openPR: 10
-    closedIssue: 75
-    openIssue: 3
-    commit: 578
+    openPR: 8
+    closedIssue: 73
+    openIssue: 4
+    commit: 582
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 1
     mergedPR: 20
-    openPR: 15
-    closedIssue: 134
-    openIssue: 4
-    commit: 948
+    openPR: 13
+    closedIssue: 132
+    openIssue: 5
+    commit: 952
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 5
     mergedPR: 30
-    openPR: 17
-    closedIssue: 289
-    openIssue: 6
-    commit: 1544
+    openPR: 15
+    closedIssue: 287
+    openIssue: 7
+    commit: 1548
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 7
     mergedPR: 59
-    openPR: 18
-    closedIssue: 511
-    openIssue: 8
-    commit: 1868
+    openPR: 16
+    closedIssue: 510
+    openIssue: 9
+    commit: 1872
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 9
     mergedPR: 59
-    openPR: 18
-    closedIssue: 799
-    openIssue: 8
-    commit: 2751
+    openPR: 16
+    closedIssue: 798
+    openIssue: 9
+    commit: 2755
 total:
   release: 46
   mergedPR: 60
-  openPR: 18
+  openPR: 16
   closedIssue: 4336
-  openIssue: 8
-  commit: 13188
+  openIssue: 9
+  commit: 13192
 ---
 path: /home/runner/.x-repo/github.com/tmux/tmux
-collectedAt: 2026-12-24T07:10:24Z
+collectedAt: 2026-12-25T07:00:32Z
 loc:
   C:
-    code: 97676
+    code: 97674
     comments: 10253
     blanks: 14194
     files: 210
   Sh:
-    code: 41540
-    comments: 5879
-    blanks: 7052
+    code: 41549
+    comments: 5881
+    blanks: 7053
     files: 449
   CHeader:
     code: 5615
@@ -148,8 +148,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 221
-    blanks: 77
+    comments: 227
+    blanks: 79
     files: 2
   Text:
     code: 0
@@ -157,9 +157,9 @@ loc:
     blanks: 117
     files: 6
 total:
-  code: 149944
-  comments: 20460
-  blanks: 23116
+  code: 149951
+  comments: 20468
+  blanks: 23119
   files: 717
 ---
 date: "2026-11-30"
@@ -268,4 +268,4 @@ checks:
     details:
       - 'Warn: branch protection not enabled for branch ''master'''
 ---
-{"id":475303836,"author":{"login":"nicm","id":304243,"node_id":"MDQ6VXNlcjMwNDI0Mw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAjIUe84cVI-c","tag_name":"3.8a","target_commitish":"master","name":"tmux 3.8a","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T14:13:01Z","updated_at":"2026-12-09T14:19:27Z","published_at":"2026-12-09T14:19:27Z","assets":[{"id":855703010,"node_id":"RA_kwDOAjIUe84zAP3i","name":"tmux-3.8a.tar.gz","label":null,"uploader":{"login":"nicm","id":304243,"node_id":"MDQ6VXNlcjMwNDI0Mw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":898084,"digest":"sha256:fabf29af2d69e2760f3d07aed912f281907290a25ec4459e31e4b8cff154d0c9","download_count":19327,"created_at":"2026-12-09T14:19:24Z","updated_at":"2026-12-09T14:19:25Z"}],"body":"This is a bug fix release of tmux 3.8\r\n\r\nFor a list of changes [please read the CHANGES file](https://raw.githubusercontent.com/tmux/tmux/3.8a/CHANGES); for release notes [please see this issue](https://github.com/tmux/tmux/issues/5584)","reactions":{"total_count":54,"+1":30,"-1":0,"laugh":2,"hooray":6,"confused":0,"heart":7,"rocket":9,"eyes":0}}
+{"id":475303836,"author":{"login":"nicm","id":304243,"node_id":"MDQ6VXNlcjMwNDI0Mw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAjIUe84cVI-c","tag_name":"3.8a","target_commitish":"master","name":"tmux 3.8a","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T14:13:01Z","updated_at":"2026-12-09T14:19:27Z","published_at":"2026-12-09T14:19:27Z","assets":[{"id":855703010,"node_id":"RA_kwDOAjIUe84zAP3i","name":"tmux-3.8a.tar.gz","label":null,"uploader":{"login":"nicm","id":304243,"node_id":"MDQ6VXNlcjMwNDI0Mw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":898084,"digest":"sha256:fabf29af2d69e2760f3d07aed912f281907290a25ec4459e31e4b8cff154d0c9","download_count":21546,"created_at":"2026-12-09T14:19:24Z","updated_at":"2026-12-09T14:19:25Z"}],"body":"This is a bug fix release of tmux 3.8\r\n\r\nFor a list of changes [please read the CHANGES file](https://raw.githubusercontent.com/tmux/tmux/3.8a/CHANGES); for release notes [please see this issue](https://github.com/tmux/tmux/issues/5584)","reactions":{"total_count":54,"+1":30,"-1":0,"laugh":2,"hooray":6,"confused":0,"heart":7,"rocket":9,"eyes":0}}
