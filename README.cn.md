@@ -47,47 +47,28 @@ x install tmux
 
 ## 流行度
 
-- **Star**: 50,978 · **Fork**: 3,128 · **开放 issue**: 4,345 · **贡献者**: 29
+- **Star**: 51,002 · **Fork**: 3,127 · **开放 issue**: 4,346 · **贡献者**: 29
 
 ## 累计统计
 
-- **发布数**: 46 · **已合并 PR**: 60 · **开放 PR**: 16 · **已关闭 issue**: 4336 · **开放 issue**: 9 · **提交数**: 13192
+- **发布数**: 46 · **已合并 PR**: 60 · **开放 PR**: 19 · **已关闭 issue**: 4336 · **开放 issue**: 10 · **提交数**: 13192
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 10 | 6 | 29 | 3 | 337 |
-| last60d | 2026-10-26 | 1 | 12 | 8 | 73 | 4 | 582 |
-| 90d | 2026-09-26 | 1 | 20 | 13 | 132 | 5 | 952 |
-| last180d | 2026-06-28 | 5 | 30 | 15 | 287 | 7 | 1548 |
-| 360d | 2025-12-30 | 7 | 59 | 16 | 510 | 9 | 1872 |
-| last720d | 2025-01-04 | 9 | 59 | 16 | 798 | 9 | 2755 |
+| 30d | 2026-11-26 | 1 | 5 | 9 | 29 | 4 | 337 |
+| last60d | 2026-10-27 | 1 | 12 | 11 | 71 | 5 | 582 |
+| 90d | 2026-09-27 | 1 | 20 | 16 | 132 | 6 | 952 |
+| last180d | 2026-06-29 | 5 | 30 | 18 | 282 | 8 | 1548 |
+| 360d | 2025-12-31 | 7 | 59 | 19 | 508 | 10 | 1872 |
+| last720d | 2025-01-05 | 9 | 59 | 19 | 797 | 10 | 2755 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [tmux-3.8a.tar.gz](https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz) | 877.0 KiB | `native/unknown` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tmux) 上共有 **238** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**157** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.8a` | ✅ latest |
-| Debian 14 | `3.8a` | ✅ latest |
-| Debian 13 | `3.5a` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.6a` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4` | ⚠️ outdated |
-| Arch | `3.8_a` | ⚠️ outdated |
-| Homebrew | `3.8a` | ✅ latest |
-| Fedora rawhide | `3.8` | ⚠️ outdated |
-| Nix unstable | `3.8` | ⚠️ outdated |
-| Void | `3.8` | ⚠️ outdated |
-| Alpine edge | `3.8a` | ✅ latest |
-| openSUSE Tumbleweed | `3.8` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -98,4 +79,4 @@ tmux 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:00:46Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:42:18Z._
