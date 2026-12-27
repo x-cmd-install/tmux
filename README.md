@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 51,002 · **Forks**: 3,127 · **Open issues**: 4,346 · **Contributors**: 29
+- **Stars**: 51,028 · **Forks**: 3,134 · **Open issues**: 4,351 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 19 · **Closed issues**: 4336 · **Open issues**: 10 · **Commits**: 13192
+- **Releases**: 46 · **Merged PRs**: 60 · **Open PRs**: 25 · **Closed issues**: 4336 · **Open issues**: 15 · **Commits**: 13192
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 5 | 9 | 29 | 4 | 337 |
-| last60d | 2026-10-27 | 1 | 12 | 11 | 71 | 5 | 582 |
-| 90d | 2026-09-27 | 1 | 20 | 16 | 132 | 6 | 952 |
-| last180d | 2026-06-29 | 5 | 30 | 18 | 282 | 8 | 1548 |
-| 360d | 2025-12-31 | 7 | 59 | 19 | 508 | 10 | 1872 |
-| last720d | 2025-01-05 | 9 | 59 | 19 | 797 | 10 | 2755 |
+| 30d | 2026-11-27 | 1 | 5 | 15 | 27 | 9 | 237 |
+| last60d | 2026-10-28 | 1 | 12 | 17 | 69 | 10 | 567 |
+| 90d | 2026-09-28 | 1 | 19 | 22 | 130 | 11 | 895 |
+| last180d | 2026-06-30 | 5 | 30 | 24 | 277 | 13 | 1435 |
+| 360d | 2026-01-01 | 7 | 59 | 25 | 507 | 15 | 1863 |
+| last720d | 2025-01-06 | 9 | 59 | 25 | 796 | 15 | 2755 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:17Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:23Z._
