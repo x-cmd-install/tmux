@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 898500,
       "digest": "sha256:689bbbcd98b9c70fdca7b40227548ee4d55bf158899a29e9002bdbe011e10e88",
-      "download_count": 2912,
+      "download_count": 4023,
       "created_at": "2026-12-30T11:27:09Z",
       "updated_at": "2026-12-30T11:27:11Z",
       "browser_download_url": "https://github.com/tmux/tmux/releases/download/3.8b/tmux-3.8b.tar.gz"
@@ -78,14 +78,14 @@
   "body": "This is a bug fix release of tmux 3.8\r\n\r\nFor a list of changes [please read the CHANGES file](https://raw.githubusercontent.com/tmux/tmux/3.8b/CHANGES); for release notes https://github.com/tmux/tmux/issues/5584",
   "reactions": {
     "url": "https://api.github.com/repos/tmux/tmux/releases/503828639/reactions",
-    "total_count": 16,
-    "+1": 7,
+    "total_count": 20,
+    "+1": 8,
     "-1": 0,
     "laugh": 0,
-    "hooray": 4,
+    "hooray": 5,
     "confused": 0,
-    "heart": 4,
-    "rocket": 1,
+    "heart": 5,
+    "rocket": 2,
     "eyes": 0
   }
 }
